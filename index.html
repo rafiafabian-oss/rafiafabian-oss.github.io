@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rafi Ahmad Fabiannaufal</title>
+<meta name="description" content="Electrical engineering student at ITB (graduating August 2027). Projects in power systems, control, instrumentation and data, from an LQR-balanced inverted pendulum to a 70 kV city grid.">
+<link rel="canonical" href="https://rafiafabian-oss.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rafiafabian-oss.github.io/">
+<meta property="og:title" content="Rafi Ahmad Fabiannaufal · Electrical Engineering, ITB">
+<meta property="og:description" content="Electrical engineering student at ITB (graduating August 2027). Projects in power systems, control, instrumentation and data, from an LQR-balanced inverted pendulum to a 70 kV city grid.">
+<meta property="og:image" content="https://rafiafabian-oss.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafi Ahmad Fabiannaufal's portfolio: a clay-style 3D model of his electronics bench">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://rafiafabian-oss.github.io/og.png">
 <meta name="claude:search" content="A personal engineering portfolio website for an electrical engineering student, with rotating clay-style 3D models of each project. Visitors scroll through experience, projects, honours, skills and contact details. Deep green poster style with cream cards and orange highlights, like a competition slide deck. Also known as a resume site, personal homepage or project showcase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -61,9 +72,9 @@ nav a{text-decoration:none;font-size:14.5px;opacity:.85;padding:10px 2px}nav a:h
       <div class="chip"><b>Anugerah Citra Ganesha 2026</b>Ganesha Karsa, ITB</div>
       <div class="chip"><b>Bandung, Indonesia</b>Open to relocating</div>
     </div>
-    <div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn s" href="https://www.linkedin.com/in/rafi-ahmad-fabiannaufal">LinkedIn</a></div>
+    <div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn s" href="CV_RafiAhmadFabiannaufal.pdf" download>Download CV</a><a class="btn s" href="https://www.linkedin.com/in/rafi-ahmad-fabiannaufal">LinkedIn</a></div>
   </div>
-  <div class="fig" id="hero"><canvas></canvas><span class="cap">My bench: inverted pendulum, maglev and a live dashboard</span></div>
+  <div class="fig" id="hero" role="img" aria-label="Clay-style 3D model of an electronics bench with an inverted pendulum rig, a maglev and a laptop dashboard" data-poster="img/hero.webp"><canvas></canvas><span class="cap">My bench: inverted pendulum, maglev and a live dashboard</span></div>
 </header>
 
 <style>
@@ -109,7 +120,7 @@ ul.b{margin:0;padding-left:20px}ul.b li{margin:6px 0}
         <li>Reconciled 66,600 source records to 64,233 finalized with every drop traced, and sped up a monitoring query 29x with a covering index on a 4-million-row table.</li>
       </ul>
     </div>
-    <div class="fig" id="pipe"><canvas></canvas></div>
+    <div class="fig" id="pipe" role="img" aria-label="Clay-style 3D model of a data pipeline: servers, data blocks moving through a tube, a database and a dashboard" data-poster="img/pipe.webp"><canvas></canvas></div>
   </article>
 </section>
 
@@ -127,35 +138,35 @@ ul.b{margin:0;padding-left:20px}ul.b li{margin:6px 0}
 <section class="wrap band" id="projects">
   <div class="sec-h"><h2>PROJECTS</h2><i>Drag a model to turn it</i></div>
   <div class="grid">
-    <article class="card proj"><div class="fig" id="pend"><canvas></canvas></div><div class="body">
+    <article class="card proj"><div class="fig" id="pend" role="img" aria-label="Clay-style 3D model of a cart-inverted pendulum rig driven by a belt and motor, with ESP32 and driver boards" data-poster="img/pend.webp"><canvas></canvas></div><div class="body">
       <h3>Cart-Inverted Pendulum on ESP32</h3><div class="meta">Multivariable Control Systems, ITB · Dec 2026</div>
       <span class="tag">LQR</span><span class="tag">Kalman filter</span><span class="tag">System identification</span>
       <p>I identified the real rig from measurements (swing period, shaft friction, a 41 to 66% motor dead zone, 53 ms lag), then designed a 10 ms discrete LQR with a Kalman observer, dead-zone compensation and an energy-based swing-up.</p>
       <div class="num"><div><b>0.09°</b>RMS tilt with the observer, vs 0.30°</div><div><b>25x</b>smoother motor commands</div><div><b>2.9 s</b>swing-up from hanging</div></div>
     </div></article>
 
-    <article class="card proj"><div class="fig" id="grid"><canvas></canvas></div><div class="body">
+    <article class="card proj"><div class="fig" id="grid" role="img" aria-label="Clay-style 3D model of a city power system: power plant, lattice towers, a substation with a capacitor bank, and four town districts" data-poster="img/grid.webp"><canvas></canvas></div><div class="body">
       <h3>70 kV Power System for a City</h3><div class="meta">Power Systems Laboratory, ITB · team of 5</div>
       <span class="tag">MATLAB SimPowerSystems</span><span class="tag">Load flow</span><span class="tag">N-2</span>
       <p>We designed generation, 70 kV transmission and N-2 feeder redundancy for a four-region city, then simulated every contingency and three-phase faults cleared by circuit breakers.</p>
       <div class="num"><div><b>305 MW</b>peak demand</div><div><b>2.07x</b>priority load on any remaining feeder</div><div><b>0.969–1.010</b>pu bus voltages</div></div>
     </div></article>
 
-    <article class="card proj"><div class="fig" id="auv"><canvas></canvas></div><div class="body">
+    <article class="card proj"><div class="fig" id="auv" role="img" aria-label="Clay-style 3D model of an underwater vehicle with camera and sonar above a coral reef" data-poster="img/auv.webp"><canvas></canvas></div><div class="body">
       <h3>Biota Monitoring for an Underwater Vehicle</h3><div class="meta">Final-year project, ITB · team of 3 · with PT Robo Marine Indonesia · in progress</div>
       <span class="tag">Specifications</span><span class="tag">Machine learning</span><span class="tag">Sonar</span>
       <p>Camera and machine learning to identify reef biota and coral condition, plus forward-looking sonar for obstacles, on a hybrid AUV-glider. We wrote 16 measurable specifications, each with a test procedure and pass criterion, and the business case.</p>
       <div class="num"><div><b>16</b>specifications with test procedures</div><div><b>≤ 58.2 W</b>added power budget</div><div><b>Rp110.5 M</b>unit cost in the business case</div></div>
     </div></article>
 
-    <article class="card proj"><div class="fig" id="mag"><canvas></canvas></div><div class="body">
+    <article class="card proj"><div class="fig" id="mag" role="img" aria-label="Clay-style 3D model of a magnetic levitation rig with a laptop showing step responses" data-poster="img/mag.webp"><canvas></canvas></div><div class="body">
       <h3>PID Magnetic Levitation</h3><div class="meta">Control Systems, ITB</div>
       <span class="tag">PID</span><span class="tag">Root locus</span><span class="tag">Bode, Nyquist</span>
       <p>The first PID design overshot by 239%. Instead of detuning it, I traced the cause to the controller zero being excited by the step input, and a pre-filter fixed it with the design intact.</p>
       <div class="num"><div><b>4.41%</b>overshoot after the fix</div><div><b>0.63 s</b>settling time</div><div><b>0</b>steady-state error</div></div>
     </div></article>
 
-    <article class="card proj"><div class="fig" id="chain"><canvas></canvas></div><div class="body">
+    <article class="card proj"><div class="fig" id="chain" role="img" aria-label="Clay-style 3D model of a battery pack, a tester, a chain of blocks and a verification screen" data-poster="img/chain.webp"><canvas></canvas></div><div class="body">
       <h3>BattChain: EV Battery Health Records</h3><div class="meta">Blockchain Infrastructure, ITB · team of 4</div>
       <span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">JavaScript</span>
       <p>Registered labs write each battery health test on-chain with a hash of the full report. My contract rejects odometer rollbacks, implausible health jumps and unregistered writers; a web page checks any report against its stored hash.</p>
@@ -230,7 +241,7 @@ footer{opacity:.6;font-size:13px;padding:20px 0 36px}
     <div class="card">
       <div><small>Email</small><a href="mailto:rafi.afabian@gmail.com">rafi.afabian@gmail.com</a></div>
       <div><small>Phone</small>+62 812-2102-4572</div>
-      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/rafi-ahmad-fabiannaufal">linkedin.com/in/rafi-ahmad-fabiannaufal</a></div>
+      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/rafi-ahmad-fabiannaufal">linkedin.com/in/rafi-ahmad-fabiannaufal</a></div><div><small>CV</small><a href="CV_RafiAhmadFabiannaufal.pdf" download>Download PDF (2 pages)</a></div>
       <div><small>Code</small><a href="https://github.com/rafiafabian-oss">github.com/rafiafabian-oss</a></div>
     </div>
   </div>
@@ -240,6 +251,10 @@ footer{opacity:.6;font-size:13px;padding:20px 0 36px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
+const poster = el => { if (!el.dataset.poster) return; const bg = getComputedStyle(el).backgroundImage, has = bg && bg !== 'none';
+  Object.assign(el.style, { backgroundImage: 'url(' + el.dataset.poster + ')' + (has ? ', ' + bg : ''), backgroundSize: 'contain' + (has ? ', auto' : ''),
+    backgroundPosition: 'center' + (has ? ', 0 0' : ''), backgroundRepeat: 'no-repeat' + (has ? ', repeat' : '') }); };
+if (!window.THREE) document.querySelectorAll('.fig[data-poster]').forEach(poster);
 if (window.THREE) {
 const T = THREE, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const lin = h => new T.Color(h).convertSRGBToLinear();
@@ -274,7 +289,7 @@ const grp = (g, x = 0, y = 0, z = 0, ry = 0) => { const o = new T.Group(); o.pos
 
 function stage(el, build, o = {}) {
   const cv = el.querySelector('canvas');
-  let r; try { r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch (e) { return; }
+  let r; try { r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch (e) { poster(el); return; }
   r.setPixelRatio(Math.min(devicePixelRatio, innerWidth < 700 ? 1.5 : 2)); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
   r.outputEncoding = T.sRGBEncoding; r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
   const s = new T.Scene();
